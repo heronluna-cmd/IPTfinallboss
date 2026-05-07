@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "462432241501",
+    "project_id": "iptfinalboss",
+    "storage_bucket": "iptfinalboss.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:462432241501:android:798f2508bfb81c3dd1cab4",
+        "android_client_info": {
+          "package_name": "com.example.ipt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqO2ByI4khvxOelAeunx1ZKgCm2QTu5yQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
