@@ -89,9 +89,11 @@ public class RegisterActivity extends AppCompatActivity {
                     Map<String, Object> user = new HashMap<>();
                     user.put("fullName", name);
                     user.put("email", email);
+
                     user.put("uid", uid);
 
-                    db.collection("users").document(uid)
+                    db.collection("users")
+                            .document(uid)
                             .set(user)
                             .addOnSuccessListener(unused -> {
 
@@ -107,6 +109,7 @@ public class RegisterActivity extends AppCompatActivity {
                             })
                             .addOnFailureListener(e -> {
                                 btnRegister.setEnabled(true);
+
                                 Toast.makeText(this,
                                         e.getMessage(),
                                         Toast.LENGTH_LONG).show();
@@ -115,6 +118,7 @@ public class RegisterActivity extends AppCompatActivity {
                 })
                 .addOnFailureListener(e -> {
                     btnRegister.setEnabled(true);
+
                     Toast.makeText(this,
                             e.getMessage(),
                             Toast.LENGTH_LONG).show();

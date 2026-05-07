@@ -41,14 +41,11 @@ public class ProfileActivity extends AppCompatActivity {
         tvFullName = findViewById(R.id.tvFullName);
         tvEmail = findViewById(R.id.tvEmail);
         tvPhone = findViewById(R.id.tvPhone);
-        btnEditProfile = findViewById(R.id.btnEditProfile);
+
         btnLogout = findViewById(R.id.btnLogout);
 
         loadProfile();
 
-        btnEditProfile.setOnClickListener(v -> {
-            Toast.makeText(this, "Edit Profile clicked", Toast.LENGTH_SHORT).show();
-        });
 
         btnLogout.setOnClickListener(v -> {
             auth.signOut();

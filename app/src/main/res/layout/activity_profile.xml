@@ -149,15 +149,7 @@
         </com.google.android.material.card.MaterialCardView>
 
         <!-- EDIT BUTTON -->
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnEditProfile"
-            android:layout_width="match_parent"
-            android:layout_height="48dp"
-            android:layout_marginTop="16dp"
-            android:text="Edit Profile"
-            android:textColor="#03DAC6"
-            android:backgroundTint="#2A2A3E"
-            app:cornerRadius="16dp" />
+
 
         <!-- LOGOUT BUTTON -->
         <com.google.android.material.button.MaterialButton

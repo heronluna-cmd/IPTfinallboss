@@ -70,7 +70,7 @@ public class MainActivity extends AppCompatActivity {
                         String fullName = documentSnapshot.getString("fullName");
                         tvUserName.setText(fullName != null ? fullName : "User");
                     } else {
-                        tvUserName.setText("User");
+                        tvUserName.setText("");
                     }
                 })
                 .addOnFailureListener(e -> tvUserName.setText("User"));
